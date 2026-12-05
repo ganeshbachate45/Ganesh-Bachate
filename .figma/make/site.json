@@ -1,0 +1,10 @@
+{
+  "description": "A professional portfolio showcasing Ganesh Bachate’s software development services, experience, and projects, helping employers and clients find practical digital solutions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
